@@ -1,0 +1,15 @@
+ESPIRITO DA FLORESTA - projeto Android (WebView)
+
+Opcao A - sem instalar nada (GitHub):
+ 1. Crie um repositorio no GitHub e envie TODO o conteudo desta pasta (inclusive a pasta .github).
+ 2. Aba Actions > Build APK > Run workflow (ou ele roda sozinho ao enviar).
+ 3. Quando terminar, abra a execucao, baixe o arquivo EspiritoDaFloresta-APK (zip) e extraia o app-debug.apk.
+ 4. Passe o APK para o celular e instale (permita "instalar apps desconhecidos").
+
+Opcao B - Android Studio:
+ 1. File > Open e escolha esta pasta. Espere o Gradle sincronizar.
+ 2. (Opcional, para jogar offline) baixe https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
+    para app/src/main/assets/three.min.js e troque o endereco do <script> em index.html por three.min.js.
+ 3. Build > Build Bundle(s) / APK(s) > Build APK(s). O arquivo fica em app/build/outputs/apk/debug/.
+
+Orientacao: o jogo abre em paisagem. Para retrato, troque sensorLandscape por sensorPortrait no AndroidManifest.xml.
